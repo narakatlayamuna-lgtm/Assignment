@@ -75,3 +75,8 @@ rejects selections with fewer than three points or a singular system.
 - The starter `drawCircle` helper accepts integer center and radius values,
   so the displayed circle can be off by up to one pixel.
 - Invalid best-fit input is reported in the console.
+
+## Demo
+
+The recording is in demo/demo.mp4.
+Video link (if too large for the repo): <add link here>
